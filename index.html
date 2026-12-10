@@ -1,0 +1,469 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#101923">
+    <meta name="description" content="League Connect — sua comunidade de League of Legends.">
+
+    <title>League Connect — Sua comunidade de League of Legends</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cinzel:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- HEADER -->
+    <header class="topbar">
+
+        <a href="index.html" class="brand">
+            <span class="brand-icon">♜</span>
+            <span class="brand-name">LEAGUE<br>CONNECT</span>
+        </a>
+
+        <div class="search-container">
+            <span>⌕</span>
+            <input type="search" id="globalSearch"
+                placeholder="Buscar jogadores, campeões, equipes...">
+        </div>
+
+        <nav class="top-navigation">
+            <a href="#" class="top-link active">
+                <span>⌂</span>
+                <small>Início</small>
+            </a>
+
+            <a href="#communities" class="top-link">
+                <span>♧</span>
+                <small>Grupos</small>
+            </a>
+
+            <a href="#duo" class="top-link">
+                <span>⚔</span>
+                <small>Duos</small>
+            </a>
+
+            <a href="#tournaments" class="top-link">
+                <span>♛</span>
+                <small>Torneios</small>
+            </a>
+
+            <a href="#esports" class="top-link">
+                <span>♜</span>
+                <small>Esports</small>
+            </a>
+
+            <a href="#messages" class="top-link">
+                <span>✉</span>
+                <small>Mensagens</small>
+            </a>
+
+            <a href="#notifications" class="top-link">
+                <span>♧</span>
+                <small>Alertas</small>
+            </a>
+        </nav>
+
+        <button class="profile-menu" id="profileMenu">
+            <div class="avatar avatar-gold">S</div>
+            <div class="profile-info">
+                <strong>SummonerX</strong>
+                <small><span class="online-dot"></span> Online</small>
+            </div>
+            <span>⌄</span>
+        </button>
+
+        <button class="mobile-menu" id="mobileMenu">☰</button>
+
+    </header>
+
+    <!-- MAIN LAYOUT -->
+    <main class="dashboard">
+
+        <!-- LEFT SIDEBAR -->
+        <aside class="left-sidebar">
+
+            <nav class="side-navigation">
+
+                <a href="#feed" class="side-link active">
+                    <span>▤</span> Meu Feed
+                </a>
+
+                <a href="#duo" class="side-link">
+                    <span>♧</span> Duo Finder / LFG
+                </a>
+
+                <a href="#communities" class="side-link">
+                    <span>♜</span> Guildas e Equipes
+                </a>
+
+                <a href="#champions" class="side-link">
+                    <span>♙</span> Campeões
+                </a>
+
+                <a href="#clips" class="side-link">
+                    <span>▣</span> Clipes e Destaques
+                </a>
+
+                <a href="#builds" class="side-link">
+                    <span>⚒</span> Builds e Guias
+                </a>
+
+                <a href="#streams" class="side-link">
+                    <span>◉</span> Transmissões
+                </a>
+
+            </nav>
+
+            <div class="sidebar-divider"></div>
+
+            <!-- FRIENDS -->
+            <section class="friends-panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <h3>Meu Party / LFG</h3>
+                        <p>Amigos disponíveis para jogar</p>
+                    </div>
+
+                    <button class="icon-button" title="Adicionar amigo">+</button>
+                </div>
+
+                <div class="friend-list">
+
+                    <div class="friend">
+                        <div class="avatar avatar-purple">S</div>
+                        <div class="friend-info">
+                            <strong>Summoner</strong>
+                            <small>◈ Riven</small>
+                        </div>
+                        <span class="rank gold">Gold</span>
+                    </div>
+
+                    <div class="friend">
+                        <div class="avatar avatar-red">B</div>
+                        <div class="friend-info">
+                            <strong>Belkv Feeds</strong>
+                            <small>◈ Platinum</small>
+                        </div>
+                        <span class="rank gold">Gold</span>
+                    </div>
+
+                    <div class="friend">
+                        <div class="avatar avatar-blue">N</div>
+                        <div class="friend-info">
+                            <strong>Nekonix</strong>
+                            <small>◈ Puck</small>
+                        </div>
+                        <span class="rank platinum">Platinum</span>
+                    </div>
+
+                    <div class="friend">
+                        <div class="avatar avatar-green">J</div>
+                        <div class="friend-info">
+                            <strong>Joly Kaiang</strong>
+                            <small>◈ Darius</small>
+                        </div>
+                        <span class="rank emerald">Emerald</span>
+                    </div>
+
+                    <div class="friend">
+                        <div class="avatar avatar-orange">P</div>
+                        <div class="friend-info">
+                            <strong>PentakillPro</strong>
+                            <small>◈ Yasuo</small>
+                        </div>
+                        <span class="rank gold">Gold</span>
+                    </div>
+
+                    <div class="friend">
+                        <div class="avatar avatar-pink">S</div>
+                        <div class="friend-info">
+                            <strong>Shamion</strong>
+                            <small>◈ Diamond</small>
+                        </div>
+                        <span class="rank diamond">Diamond</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </aside>
+
+        <!-- CENTRAL FEED -->
+        <section class="feed-column" id="feed">
+
+            <!-- CREATE POST -->
+            <section class="create-post card">
+
+                <div class="create-post-top">
+                    <div class="avatar avatar-gold">S</div>
+
+                    <button class="post-input" id="openPost">
+                        Compartilhe sua jogada, clipe ou procure um duo...
+                    </button>
+                </div>
+
+                <div class="post-options">
+                    <button data-post-type="photo">▧ Foto/Vídeo</button>
+                    <button data-post-type="clip">▣ Clipe</button>
+                    <button data-post-type="build">⚒ Build</button>
+                    <button data-post-type="duo">⚔ Procurar Duo</button>
+                </div>
+
+            </section>
+
+            <!-- POST -->
+            <article class="post-card card">
+
+                <div class="post-header">
+
+                    <div class="avatar avatar-purple">P</div>
+
+                    <div class="post-author">
+                        <strong>PentakillPro</strong>
+                        <small>Summoner · Gold III · há 3 horas</small>
+                    </div>
+
+                    <button class="more-button">•••</button>
+
+                </div>
+
+                <div class="post-content">
+
+                    <p>
+                        Clean Pentakill de Yasuo no Clash!
+                        🔥⚔
+                    </p>
+
+                    <div class="video-preview">
+                        <img
+                            src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=900"
+                            alt="Prévia de gameplay"
+                        >
+
+                        <button class="play-button">▶</button>
+
+                        <div class="video-controls">
+                            <span>▶</span>
+                            <div class="video-progress">
+                                <span></span>
+                            </div>
+                            <span>◖</span>
+                            <span>⚙</span>
+                            <span>⛶</span>
+                        </div>
+
+                    </div>
+
+                    <div class="post-tags">
+                        <span>#Yasuo</span>
+                        <span>#Clash</span>
+                        <span>#Pentakill</span>
+                    </div>
+
+                </div>
+
+                <div class="post-stats">
+                    <span id="likeCount">128 curtidas</span>
+                    <span>24 comentários</span>
+                </div>
+
+                <div class="post-actions">
+
+                    <button class="like-button" id="likeButton">
+                        ♡ Curtir
+                    </button>
+
+                    <button>▤ Comentar</button>
+
+                    <button>↗ Compartilhar</button>
+
+                    <button>▣ Salvar</button>
+
+                </div>
+
+            </article>
+
+            <!-- DUO ADVERTISEMENT -->
+            <section class="duo-banner card" id="duo">
+
+                <div class="duo-icon">♧</div>
+
+                <div class="duo-content">
+                    <h3>Procurando um parceiro de Ranked?</h3>
+                    <p>
+                        Buscando Main Support para subir de elo!
+                        ADC disponível para duo.
+                    </p>
+
+                    <div class="duo-players">
+                        <div class="avatar avatar-purple">J</div>
+                        <div class="avatar avatar-blue">M</div>
+                        <span class="rank gold">Gold</span>
+                        <span class="rank platinum">Platinum</span>
+                    </div>
+                </div>
+
+                <button class="gold-button" id="joinLobby">
+                    Encontrar Duo
+                </button>
+
+            </section>
+
+        </section>
+
+        <!-- RIGHT SIDEBAR -->
+        <aside class="right-sidebar">
+
+            <!-- TOURNAMENTS -->
+            <section class="right-card card" id="tournaments">
+
+                <h3>TORNEIOS E CLASH</h3>
+
+                <div class="tournament-banner">
+
+                    <div>
+                        <strong>Campeonato da Comunidade</strong>
+                        <small>Inscrições abertas</small>
+                    </div>
+
+                    <span class="trophy">♛</span>
+
+                </div>
+
+            </section>
+
+            <!-- TRENDING -->
+            <section class="right-card card" id="champions">
+
+                <h3>CAMPEÕES EM DESTAQUE</h3>
+
+                <div class="champion-grid">
+
+                    <div class="champion">
+                        <div class="champion-image jinx"></div>
+                        <strong>Jinx</strong>
+                        <small>52,4%</small>
+                    </div>
+
+                    <div class="champion">
+                        <div class="champion-image yasuo"></div>
+                        <strong>Yasuo</strong>
+                        <small>50,1%</small>
+                    </div>
+
+                    <div class="champion">
+                        <div class="champion-image garen"></div>
+                        <strong>Garen</strong>
+                        <small>52,4%</small>
+                    </div>
+
+                    <div class="champion">
+                        <div class="champion-image ahri"></div>
+                        <strong>Ahri</strong>
+                        <small>51,2%</small>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- ESPORTS -->
+            <section class="right-card card" id="esports">
+
+                <h3>PRO MATCHES / ESPORTS</h3>
+
+                <div class="match">
+                    <small>CBLOL · Partida em destaque</small>
+                    <div>
+                        <strong>LOUD</strong>
+                        <span>VS</span>
+                        <strong>paiN</strong>
+                    </div>
+                </div>
+
+                <div class="match">
+                    <small>LCK · Partida em destaque</small>
+                    <div>
+                        <strong>T1</strong>
+                        <span>VS</span>
+                        <strong>Gen.G</strong>
+                    </div>
+                </div>
+
+                <div class="match">
+                    <small>LEC · Partida em destaque</small>
+                    <div>
+                        <strong>G2</strong>
+                        <span>VS</span>
+                        <strong>Fnatic</strong>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- QUICK DUO -->
+            <section class="right-card card quick-duo">
+
+                <h3>DUO FINDER QUICK MATCH</h3>
+
+                <div class="quick-duo-content">
+                    <strong>⚑ Procurando partida</strong>
+
+                    <label class="switch">
+                        <input type="checkbox" id="quickMatch">
+                        <span class="switch-slider"></span>
+                    </label>
+                </div>
+
+                <p id="quickMatchStatus">Você está offline no Duo Finder.</p>
+
+            </section>
+
+        </aside>
+
+    </main>
+
+</div>
+
+<!-- POST MODAL -->
+<div class="modal-overlay" id="postModal">
+
+    <div class="modal">
+
+        <div class="modal-header">
+            <h2>Criar publicação</h2>
+            <button id="closePost">✕</button>
+        </div>
+
+        <textarea
+            id="postText"
+            placeholder="O que está acontecendo no Rift?"
+        ></textarea>
+
+        <div class="modal-footer">
+            <span>Compartilhe com a comunidade</span>
+            <button class="gold-button" id="publishPost">
+                Publicar
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
